@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/Inkfish_Sepia.egg-info/PKG-INFO
+src/Inkfish_Sepia.egg-info/SOURCES.txt
+src/Inkfish_Sepia.egg-info/dependency_links.txt
+src/Inkfish_Sepia.egg-info/requires.txt
+src/Inkfish_Sepia.egg-info/top_level.txt
+src/Sepia/__init__.py
+src/Sepia/core.py
+src/sepia/__init__.py
+src/sepia/core.py
+tests/test_core.py

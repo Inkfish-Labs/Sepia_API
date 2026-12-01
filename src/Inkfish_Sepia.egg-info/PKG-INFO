@@ -1,0 +1,75 @@
+Metadata-Version: 2.4
+Name: Inkfish-Sepia
+Version: 0.3.0
+Summary: Reusable Python flowchart model with SVG and PNG rendering
+Author: iancullinane06
+Project-URL: Homepage, https://inkfish-labs.github.io/
+Project-URL: Documentation, https://inkfish-labs.github.io/
+Keywords: flowchart,diagram,Inkfish,rendering,svg,png
+Classifier: Development Status :: 3 - Alpha
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3 :: Only
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Programming Language :: Python :: 3.14
+Classifier: Programming Language :: Python :: 3.15
+Classifier: Topic :: Scientific/Engineering :: Visualization
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: Pillow>=10.0
+Provides-Extra: dev
+Requires-Dist: build>=1.2; extra == "dev"
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: python-dotenv>=1.0; extra == "dev"
+Requires-Dist: twine>=5; extra == "dev"
+
+# Inkfish Labs Sepia API
+
+Reusable Python flowchart model with SVG and PNG rendering.
+
+## Install
+
+```powershell
+python -m pip install 
+```
+
+For development:
+
+```powershell
+python -m pip install -e .[dev]
+```
+
+## Python API
+
+```python
+from Sepia import Flowchart
+
+chart = Flowchart()
+chart.add_block("start", "start", "Start")
+svg = chart.render_svg()
+png = chart.render_png()
+```
+
+## Tests
+
+```powershell
+python -m pytest
+```
+
+## Build for PyPI
+
+```powershell
+python -m build
+python -m twine check --strict dist\*
+```
+
+Upload a release only after testing the wheel:
+
+```powershell
+python -m twine upload --repository testpypi dist\*
+python -m twine upload dist\*
+```
