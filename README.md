@@ -2,6 +2,13 @@
 
 Reusable Python flowchart model with SVG and PNG rendering.
 
+## About the name
+
+Sepia is the name for a warm brown pigment and the color made with it. The
+traditional pigment came from the ink of cuttlefish; *sepia* comes from the
+Greek word for cuttlefish via Latin. A fitting name for an Inkfish Labs
+project.
+
 ## Install
 
 ```powershell
